@@ -1,0 +1,83 @@
+{
+  "name": "@monkeyracer25/ipcc-bmad-v6",
+  "version": "2.0.0",
+  "description": "IPCC BMAD Pack v6 - Production-ready BMAD v6 compatible IP documentation system for DEMPE-compliant Isle of Man structures",
+  "type": "module",
+  "main": "bin/install.js",
+  "bin": {
+    "ipcc-install": "bin/install.js",
+    "ipcc-governance": "bin/governance.js",
+    "ipcc-validate": "bin/validate.js"
+  },
+  "scripts": {
+    "install-client": "node bin/install.js",
+    "governance": "node bin/governance.js",
+    "validate": "node bin/validate.js",
+    "validate-config": "node tests/validate-config.js",
+    "validate-agents": "node tests/validate-agents.js",
+    "validate-flows": "node tests/validate-flows.js",
+    "validate-templates": "node tests/validate-templates.js",
+    "validate-all": "npm run validate-config && npm run validate-agents && npm run validate-flows && npm run validate-templates",
+    "test": "npm run validate-all"
+  },
+  "keywords": [
+    "ipcc",
+    "bmad",
+    "bmad-v6",
+    "expansion-pack",
+    "isle-of-man",
+    "ip",
+    "intellectual-property",
+    "dempe",
+    "compliance",
+    "governance",
+    "gaar",
+    "cfc",
+    "dpt",
+    "beps",
+    "esr",
+    "tax-planning",
+    "documentation",
+    "workflow"
+  ],
+  "author": "IPCC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monkeyracer25/IPCC-BMAD-PACK.git",
+    "directory": "v2"
+  },
+  "homepage": "https://github.com/monkeyracer25/IPCC-BMAD-PACK/tree/v2#readme",
+  "bugs": {
+    "url": "https://github.com/monkeyracer25/IPCC-BMAD-PACK/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "bmad": {
+    "version": "6.0.0-alpha.0",
+    "packVersion": "2.0.0",
+    "packType": "expansion",
+    "configFile": "config.yaml",
+    "agents": 33,
+    "flows": 10,
+    "phases": 10
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  },
+  "dependencies": {
+    "inquirer": "^9.2.0"
+  },
+  "devDependencies": {},
+  "peerDependencies": {
+    "bmad-method": ">=6.0.0-alpha.0"
+  },
+  "peerDependenciesMeta": {
+    "bmad-method": {
+      "optional": true
+    }
+  }
+}

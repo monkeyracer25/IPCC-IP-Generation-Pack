@@ -1,0 +1,387 @@
+# IPCC BMAD Expansion Pack - BMAD v6 Configuration
+# Version: 2.0.0 (v6-compatible)
+# Last Updated: 2025-10-13
+
+name: ipcc-bmad-pack
+version: 2.0.0
+short-title: IPCC DEMPE Compliance Pack
+description: >-
+  IP holding company documentation toolkit ensuring all DEMPE (Development,
+  Enhancement, Maintenance, Protection, Exploitation) activities occur in
+  Isle of Man with comprehensive governance, compliance validation, and
+  audit trails. Includes 33 specialized agents across 10 phases for
+  tax-compliant IP structuring.
+author: IPCC
+slashPrefix: ipcc
+
+# BMAD v6 Document Management
+markdownExploder: true
+prd:
+  designDoc: docs/Bible.md
+  prdVersion: v2
+  prdSharded: false
+  storiesFilePattern: phase_{n}*.md
+
+# Architecture Configuration (v6 feature)
+architecture:
+  architectureFile: docs/DEMPE_FRAMEWORK.md
+  architectureVersion: v1
+  architectureSharded: true
+  architectureShardedLocation: expansion-pack/flows
+
+# Custom Technical Documents (IPCC-specific)
+customTechnicalDocuments:
+  - expansion-pack/governance/governance_coversheet.md
+  - docs/Bible.md
+  - docs/HOW_TO_USE.md
+  - CLAUDE.md
+
+# Development Configuration (v6 feature)
+devLoadAlwaysFiles:
+  - docs/Bible.md
+  - expansion-pack/governance/governance_coversheet.md
+  - CLAUDE.md
+  - expansion-pack/flows/phase_00.md
+devDebugLog: .ai/debug-log.md
+devStoryLocation: expansion-pack/flows
+
+# IPCC-Specific Governance Configuration
+governance:
+  enabled: true
+  controlRegisterPath: .ipcc/control_register.csv
+  coverSheetTemplate: expansion-pack/governance/governance_coversheet.md
+  auditLogPath: .ipcc/audit_log.csv
+  requiredApprovals:
+    - KYC_AML
+    - DEMPE_VALIDATION
+    - GOVERNANCE_REVIEW
+    - SUBSTANCE_CHECK
+  blockingFailures: true
+  immutableRecords: true
+
+# Tax & Compliance Frameworks
+compliance:
+  frameworks:
+    - GAAR      # General Anti-Abuse Rule
+    - CFC       # Controlled Foreign Company
+    - DPT       # Diverted Profits Tax
+    - BEPS      # Base Erosion and Profit Shifting
+    - ESR       # Economic Substance Requirements
+  jurisdiction: Isle of Man
+  substanceRequired: true
+  privacyFirst: true
+  taxDefensibility: true
+
+# 10-Phase Workflow Configuration
+phases:
+  count: 10
+  hitlGates: true
+  workingDirectory: "Documentation/IN PROCESS"
+  completedDirectory: "Documentation/COMPLETED"
+  uploadsDirectory: "User Uploads"
+  phaseDefinitions:
+    phase_00:
+      name: "Intake & Setup"
+      description: "Client workspace initialization and KYC/AML"
+      agents: [meeting-capture, evidence-normaliser, governance-agent]
+      gate: "Workspace initialized, KYC/AML started"
+    phase_01:
+      name: "Discovery & Business Case"
+      description: "Fact-finding, competitor analysis, clearance"
+      agents: [industry-competitor, ip-opportunity-clearance, uniqueness-validator, governance-agent]
+      gate: "Business case approved, IP opportunities identified"
+    phase_02:
+      name: "Research & Valuation Foundations"
+      description: "Benchmarking, initial valuation, market research"
+      agents: [benchmarking, valuation, governance-agent]
+      gate: "Valuation methodology approved"
+    phase_03:
+      name: "Structure Design & Financial Model"
+      description: "IP structure design, pricing, royalty modeling"
+      agents: [concept-development, pricing-seed, royalty-engine, governance-agent]
+      gate: "Structure approved, financial model validated"
+    phase_04:
+      name: "Legal Documentation Drafting"
+      description: "Contracts, licenses, chain of title, DPAs"
+      agents: [contract-drafting, licence-drafting, chain-of-title, dpa-idta, governance-agent]
+      gate: "Legal documentation approved"
+    phase_05:
+      name: "Compliance Validation & TP Study"
+      description: "Transfer pricing study, WHT analysis, tax risk assessment"
+      agents: [wht-treaty, tax-risk, governance-agent]
+      gate: "Compliance validation passed, TP study approved"
+    phase_06:
+      name: "Client Approval & Sign-Off"
+      description: "Final client review and approval"
+      agents: [governance-agent]
+      gate: "Client sign-off obtained"
+    phase_07:
+      name: "Implementation & Go-Live"
+      description: "IP creation, filing, recordal, launch"
+      agents: [brand-studio, software-creation, content-studio, data-ip, patentability, creation-dossier, filing-agent, recordal-docketing, launch-orchestrator, governance-agent]
+      gate: "IP registered, systems live"
+    phase_08:
+      name: "Governance, ESR & Audit Trail"
+      description: "Ongoing governance, ESR evidence, audit rights"
+      agents: [esr-evidence, audit-rights, privacy-steward, governance-agent]
+      gate: "Governance framework active, ESR evidence collected"
+    phase_09:
+      name: "Review, Stress-Test & Exit Readiness"
+      description: "Portfolio management, revaluation, exit planning"
+      agents: [portfolio-manager, enhancement-tracker, revaluation, tp-update, governance-agent]
+      gate: "Annual review complete, exit strategy defined"
+
+# Integration Configuration
+integrations:
+  supabase:
+    enabled: true
+    configPath: .ipcc/supabase.json
+    storageEnabled: true
+    realtimeSync: false
+  privacy:
+    gdpr: true
+    dpia: required
+    consentManagement: true
+    dataRetention: 7years
+  security:
+    hashingAlgorithm: sha256
+    timestamping: true
+    encryption: AES-256
+
+# Agent Configuration
+agents:
+  # Phase 0-1: Intake & Discovery
+  - id: meeting-capture
+    role: "Capture client meetings and intake data"
+    category: intake
+    estimatedTime: "3-4 hours"
+  - id: evidence-normaliser
+    role: "Normalize and structure evidence"
+    category: intake
+    estimatedTime: "2-3 hours"
+  - id: industry-competitor
+    role: "Industry and competitor analysis"
+    category: research
+    estimatedTime: "5-7 hours"
+  - id: ip-opportunity-clearance
+    role: "IP opportunity identification and clearance"
+    category: research
+    estimatedTime: "7-10 hours"
+  - id: uniqueness-validator
+    role: "Validate IP uniqueness and distinctiveness"
+    category: validation
+    estimatedTime: "5-7 hours"
+
+  # Phase 2-3: Valuation & Structure
+  - id: benchmarking
+    role: "Market benchmarking and comparables"
+    category: valuation
+    estimatedTime: "7-10 hours"
+  - id: valuation
+    role: "IP valuation (Income, Market, Cost approaches)"
+    category: valuation
+    estimatedTime: "12-15 hours"
+  - id: concept-development
+    role: "IP concept development and refinement"
+    category: design
+    estimatedTime: "7-10 hours"
+  - id: pricing-seed
+    role: "Initial pricing and royalty rate determination"
+    category: financial
+    estimatedTime: "5-7 hours"
+  - id: royalty-engine
+    role: "Royalty modeling and financial projections"
+    category: financial
+    estimatedTime: "10-12 hours"
+
+  # Phase 4: Legal Documentation
+  - id: contract-drafting
+    role: "Contract drafting (services agreements, NDAs)"
+    category: legal
+    estimatedTime: "10-12 hours"
+  - id: licence-drafting
+    role: "IP license agreement drafting"
+    category: legal
+    estimatedTime: "10-12 hours"
+  - id: chain-of-title
+    role: "Chain of title documentation"
+    category: legal
+    estimatedTime: "7-10 hours"
+  - id: dpa-idta
+    role: "Data processing agreements (DPA/IDTA)"
+    category: legal
+    estimatedTime: "7-10 hours"
+
+  # Phase 5: Compliance
+  - id: wht-treaty
+    role: "Withholding tax and treaty analysis"
+    category: tax
+    estimatedTime: "7-10 hours"
+  - id: tax-risk
+    role: "Tax risk assessment (GAAR, CFC, DPT)"
+    category: tax
+    estimatedTime: "10-12 hours"
+
+  # Phase 7: Implementation
+  - id: brand-studio
+    role: "Brand identity creation and guidelines"
+    category: creation
+    estimatedTime: "12-15 hours"
+  - id: software-creation
+    role: "Software IP creation and documentation"
+    category: creation
+    estimatedTime: "20-30 hours"
+  - id: content-studio
+    role: "Content creation (marketing, documentation)"
+    category: creation
+    estimatedTime: "12-15 hours"
+  - id: data-ip
+    role: "Data IP structuring and protection"
+    category: creation
+    estimatedTime: "10-12 hours"
+  - id: patentability
+    role: "Patent search and filing strategy"
+    category: ip-filing
+    estimatedTime: "10-12 hours"
+  - id: creation-dossier
+    role: "IP creation evidence dossier"
+    category: documentation
+    estimatedTime: "7-10 hours"
+  - id: filing-agent
+    role: "IP registration and filing"
+    category: ip-filing
+    estimatedTime: "5-7 hours"
+  - id: recordal-docketing
+    role: "IP recordal and docketing"
+    category: ip-filing
+    estimatedTime: "3-5 hours"
+  - id: launch-orchestrator
+    role: "Go-live orchestration and coordination"
+    category: implementation
+    estimatedTime: "7-10 hours"
+
+  # Phase 8: Governance
+  - id: esr-evidence
+    role: "Economic Substance Requirements evidence"
+    category: governance
+    estimatedTime: "10-12 hours"
+  - id: audit-rights
+    role: "Audit rights and documentation"
+    category: governance
+    estimatedTime: "5-7 hours"
+  - id: privacy-steward
+    role: "Privacy compliance and DPIA"
+    category: governance
+    estimatedTime: "7-10 hours"
+
+  # Phase 9: Ongoing
+  - id: portfolio-manager
+    role: "IP portfolio management"
+    category: management
+    estimatedTime: "5-7 hours"
+  - id: enhancement-tracker
+    role: "IP enhancement tracking"
+    category: management
+    estimatedTime: "3-5 hours"
+  - id: revaluation
+    role: "IP revaluation (annual)"
+    category: valuation
+    estimatedTime: "10-12 hours"
+  - id: tp-update
+    role: "Transfer pricing study updates"
+    category: tax
+    estimatedTime: "7-10 hours"
+
+  # Cross-Cutting
+  - id: governance-agent
+    role: "Governance validation and control"
+    category: governance
+    estimatedTime: "5-7 hours per phase"
+    crossCutting: true
+    requiredInAllPhases: true
+
+# Flow Configuration
+flows:
+  - flows/phase_00.md
+  - flows/phase_01.md
+  - flows/phase_02.md
+  - flows/phase_03.md
+  - flows/phase_04.md
+  - flows/phase_05.md
+  - flows/phase_06.md
+  - flows/phase_07.md
+  - flows/phase_08.md
+  - flows/phase_09.md
+
+# Template Configuration
+templates:
+  baseDirectory: expansion-pack/templates
+  enhancedTemplatesEnabled: true
+  templateCategories:
+    - legal
+    - financial
+    - governance
+    - technical
+    - compliance
+
+# Quality Standards
+quality:
+  minimumDocumentLength: 500
+  evidenceRequired: true
+  peerReview: true
+  governanceCheckRequired: true
+  commercialPurposeRequired: true
+  substanceEvidenceRequired: true
+
+# DEMPE Principles (Core Philosophy)
+dempe:
+  development:
+    location: Isle of Man
+    evidence: ["personnel records", "project budgets", "meeting minutes"]
+  enhancement:
+    location: Isle of Man
+    evidence: ["enhancement logs", "R&D records", "testing documentation"]
+  maintenance:
+    location: Isle of Man
+    evidence: ["support tickets", "maintenance contracts", "personnel allocation"]
+  protection:
+    location: Isle of Man
+    evidence: ["filing records", "legal opinions", "registration certificates"]
+  exploitation:
+    location: Isle of Man
+    evidence: ["licensing agreements", "marketing materials", "revenue tracking"]
+
+# Non-Negotiables (Hard Rules)
+nonNegotiables:
+  - "DEMPE activities must occur in Isle of Man"
+  - "IPCC is originator/owner, client is licensee"
+  - "Governance checks required at every phase"
+  - "Commercial purpose section mandatory in all docs"
+  - "Substance evidence section mandatory in all docs"
+  - "HITL gates cannot be bypassed without explicit override"
+  - "Immutable records (hashes, timestamps, logs)"
+  - "Privacy-first (consent + DPIA)"
+  - "Tax defensibility (benchmarking, valuation, WHT memo)"
+
+# CLI Configuration
+cli:
+  commands:
+    - /init
+    - /phase
+    - /complete
+    - /governance-check
+    - /assemble
+    - /help
+  dangerousCommands:
+    - /dangerously-skip-permissions
+    - /dangerously-force-complete
+
+# Version Control
+versionControl:
+  schemaVersion: "2.0.0"
+  bmadCompatibility: ">=6.0.0-alpha.0"
+  backwardCompatible: true
+  deprecations:
+    - file: expansion-pack/pack.yml
+      reason: "Replaced by config.yaml in v6"
+      removeInVersion: "3.0.0"
