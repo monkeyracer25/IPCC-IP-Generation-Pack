@@ -4,22 +4,87 @@
 
 ---
 
+## 🚀 Get Started in 5 Minutes
+
+**New to the pack?** Follow one of these guides:
+
+- **[QUICKSTART.md](./QUICKSTART.md)** - 5-minute setup guide (recommended for first-time users)
+- **[INSTALL.md](./INSTALL.md)** - Complete installation guide with troubleshooting
+- **[HOW_TO_USE.md](./docs/user-guide/HOW_TO_USE.md)** - Full workflow documentation
+
+---
+
+## ⚡ CRITICAL: Claude Code Setup (First-Time Users)
+
+**BEFORE using slash commands, verify `.claude/commands/` exists:**
+
+```bash
+# Check if slash commands are installed
+ls -la .claude/commands/
+
+# You should see 18 command files:
+# ipcc.md, ipcc-phase-0.md through ipcc-phase-9.md,
+# ipcc-init.md, ipcc-complete.md, ipcc-status.md,
+# ipcc-governance-check.md, ipcc-assemble.md,
+# ipcc-validate.md, ipcc-help.md
+```
+
+**If `.claude/commands/` is missing or empty:**
+
+The slash commands are included in this repository. They should already be present at `.claude/commands/`. If you cloned/downloaded this repo correctly, you're ready to use slash commands in Claude Code.
+
+**Verify slash commands work:**
+
+1. Open Claude Code
+2. Navigate to this directory: `cd "/Users/Jonny/IPCC/IPCC BMAD/IPCC-BMAD-V6"`
+3. Type `/ipcc help` in Claude Code
+4. You should see the complete command reference
+
+**If commands don't work:**
+- Ensure you're using Claude Code (https://claude.com/claude-code)
+- Ensure you're in the correct directory (this repo root)
+- Check `.claude/commands/` exists and contains .md files
+- Restart Claude Code if needed
+
+---
+
 ## For IPCC Staff: Quick Start with New Client
 
 **You have a new client. Here's what to do:**
 
 ### Prerequisites (One-Time Setup)
+
+**📖 COMPLETE INSTALLATION GUIDE: See [INSTALL.md](./INSTALL.md) for step-by-step instructions.**
+
+**Quick version:**
+
 ```bash
 # 1. Ensure Node.js 20+ installed
-node --version  # Should show v20.x.x
+node --version  # Should show v20.x.x or higher
 
-# 2. Install IPCC BMAD Pack
-npm install -g @monkeyracer25/ipcc-bmad-v6
+# 2. Navigate to the pack directory
+cd "/Users/Jonny/IPCC/IPCC BMAD/IPCC-BMAD-V6"
 
-# OR clone from GitHub
-git clone -b v2 https://github.com/monkeyracer25/IPCC-BMAD-PACK.git
-cd IPCC-BMAD-PACK
+# 3. Install dependencies
 npm install
+
+# 4. Link globally (makes commands available everywhere)
+npm link
+
+# 5. Verify installation
+which ipcc-install  # Should show a path
+```
+
+**⚠️ If commands don't work, use alternatives:**
+```bash
+# Instead of: ipcc-install
+# Use: node bin/install.js
+
+# Instead of: ipcc-governance
+# Use: node bin/governance.js
+
+# Instead of: ipcc-validate
+# Use: node bin/validate.js
 ```
 
 ### New Client Workflow (Step-by-Step)
