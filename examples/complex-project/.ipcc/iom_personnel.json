@@ -1,0 +1,358 @@
+{
+  "iom_personnel_roster": {
+    "entity": "IPCC (Isle of Man) Limited",
+    "registration_number": "123456V",
+    "registered_office": "Fort Anne, Douglas, Isle of Man IM1 5PD",
+    "last_updated": "2025-02-10",
+    "total_headcount": 12,
+    "ip_team_headcount": 4,
+    "personnel": [
+      {
+        "id": "IOM-001",
+        "name": "Dr. Sarah Chen",
+        "title": "Head of Intellectual Property",
+        "department": "IP Management",
+        "location": "Isle of Man",
+        "office": "Fort Anne, Douglas",
+        "employment_status": "Full-time permanent",
+        "start_date": "2022-03-01",
+        "iom_resident": true,
+        "iom_tax_resident": true,
+        "director": true,
+        "director_appointment_date": "2022-03-15",
+        "email": "sarah.chen@ipcc.im",
+        "phone": "+44 1624 123 001",
+        "qualifications": [
+          "PhD Pharmaceutical Sciences (Cambridge)",
+          "UK & European Patent Attorney",
+          "CIOT Advanced Certificate in Transfer Pricing"
+        ],
+        "responsibilities": [
+          "IP strategy and portfolio management",
+          "DEMPE oversight for all client IP",
+          "Board-level decision-making (IP acquisitions, licensing)",
+          "Patent prosecution budget allocation",
+          "External counsel instruction and oversight",
+          "Valuation and benchmarking reviews"
+        ],
+        "dempe_evidence": {
+          "decision_authority": "Full authority for IP matters up to £500k",
+          "board_minutes": "Signatory on all IP-related resolutions",
+          "budget_authority": "Annual IP budget £2.5M allocated by Dr. Chen",
+          "external_relationships": "Primary contact for UK/EU/US patent counsel",
+          "work_location": "IOM office (Fort Anne), 4 days/week; 1 day remote",
+          "weekly_hours": 40
+        },
+        "salary": {
+          "annual_base": 120000,
+          "currency": "GBP",
+          "bonus_structure": "Up to 30% based on portfolio performance",
+          "pension_contribution": 0.10,
+          "benefits": "Private health, company car allowance"
+        }
+      },
+      {
+        "id": "IOM-002",
+        "name": "James MacDonald",
+        "title": "Senior IP Manager",
+        "department": "IP Management",
+        "location": "Isle of Man",
+        "office": "Fort Anne, Douglas",
+        "employment_status": "Full-time permanent",
+        "start_date": "2021-09-01",
+        "iom_resident": true,
+        "iom_tax_resident": true,
+        "director": false,
+        "email": "james.macdonald@ipcc.im",
+        "phone": "+44 1624 123 002",
+        "qualifications": [
+          "LLB Law (Edinburgh)",
+          "UK Patent Attorney (trainee, qualifying 2026)",
+          "AIPPI Member"
+        ],
+        "responsibilities": [
+          "Patent and trademark prosecution coordination",
+          "Docketing and deadline management",
+          "Freedom-to-operate analyses",
+          "IP due diligence support",
+          "License agreement administration",
+          "Royalty tracking and reporting"
+        ],
+        "dempe_evidence": {
+          "decision_authority": "Operational decisions up to £50k",
+          "budget_authority": "Co-signatory on external counsel invoices",
+          "external_relationships": "Day-to-day liaison with patent agents",
+          "work_location": "IOM office (Fort Anne), 5 days/week",
+          "weekly_hours": 40
+        },
+        "salary": {
+          "annual_base": 75000,
+          "currency": "GBP",
+          "bonus_structure": "Up to 20%",
+          "pension_contribution": 0.08
+        }
+      },
+      {
+        "id": "IOM-003",
+        "name": "Emma O'Brien",
+        "title": "Compliance Officer",
+        "department": "Governance & Compliance",
+        "location": "Isle of Man",
+        "office": "Fort Anne, Douglas",
+        "employment_status": "Full-time permanent",
+        "start_date": "2023-01-15",
+        "iom_resident": true,
+        "iom_tax_resident": true,
+        "director": false,
+        "email": "emma.obrien@ipcc.im",
+        "phone": "+44 1624 123 003",
+        "qualifications": [
+          "BA Accounting & Finance (Liverpool)",
+          "ACCA Qualified",
+          "ICA Diploma in Governance"
+        ],
+        "responsibilities": [
+          "Control register maintenance",
+          "Governance cover sheet preparation",
+          "HITL review coordination",
+          "ESR evidence collection",
+          "Audit trail and record immutability",
+          "GDPR/data protection compliance",
+          "Annual substance reporting (IOM tax authorities)"
+        ],
+        "dempe_evidence": {
+          "decision_authority": "Governance approvals (non-financial)",
+          "budget_authority": "None (compliance oversight only)",
+          "external_relationships": "Liaison with IOM tax authorities, auditors",
+          "work_location": "IOM office (Fort Anne), 5 days/week",
+          "weekly_hours": 37.5
+        },
+        "salary": {
+          "annual_base": 55000,
+          "currency": "GBP",
+          "bonus_structure": "Up to 15%",
+          "pension_contribution": 0.08
+        }
+      },
+      {
+        "id": "IOM-004",
+        "name": "Liam Corlett",
+        "title": "IP Administrator",
+        "department": "IP Management",
+        "location": "Isle of Man",
+        "office": "Fort Anne, Douglas",
+        "employment_status": "Full-time permanent",
+        "start_date": "2023-06-01",
+        "iom_resident": true,
+        "iom_tax_resident": true,
+        "director": false,
+        "email": "liam.corlett@ipcc.im",
+        "phone": "+44 1624 123 004",
+        "qualifications": [
+          "HND Business Administration (IOM College)"
+        ],
+        "responsibilities": [
+          "Document management and filing",
+          "Client communications support",
+          "Meeting scheduling and minutes",
+          "Invoice processing",
+          "General administrative support"
+        ],
+        "dempe_evidence": {
+          "decision_authority": "None (administrative support only)",
+          "work_location": "IOM office (Fort Anne), 5 days/week",
+          "weekly_hours": 37.5
+        },
+        "salary": {
+          "annual_base": 32000,
+          "currency": "GBP",
+          "pension_contribution": 0.06
+        }
+      },
+      {
+        "id": "IOM-005",
+        "name": "David Kinrade",
+        "title": "Chief Financial Officer",
+        "department": "Finance",
+        "location": "Isle of Man",
+        "office": "Fort Anne, Douglas",
+        "employment_status": "Full-time permanent",
+        "start_date": "2020-06-01",
+        "iom_resident": true,
+        "iom_tax_resident": true,
+        "director": true,
+        "director_appointment_date": "2020-06-15",
+        "email": "david.kinrade@ipcc.im",
+        "phone": "+44 1624 123 005",
+        "qualifications": [
+          "ACA Chartered Accountant",
+          "MBA (Warwick Business School)"
+        ],
+        "responsibilities": [
+          "Financial strategy and planning",
+          "Budget allocation and approval (Board-level)",
+          "Transfer pricing documentation oversight",
+          "Tax compliance (IOM, UK)",
+          "Treasury and cash management",
+          "Audit coordination"
+        ],
+        "dempe_evidence": {
+          "decision_authority": "Full financial authority (Board signatory)",
+          "budget_authority": "Approves all IP-related expenditure",
+          "board_minutes": "Signatory on all financial resolutions",
+          "work_location": "IOM office (Fort Anne), 4 days/week; 1 day remote",
+          "weekly_hours": 40
+        },
+        "salary": {
+          "annual_base": 140000,
+          "currency": "GBP",
+          "bonus_structure": "Up to 40% based on IPCC profitability",
+          "pension_contribution": 0.12
+        }
+      },
+      {
+        "id": "IOM-006",
+        "name": "Catherine Brew",
+        "title": "Managing Director",
+        "department": "Executive",
+        "location": "Isle of Man",
+        "office": "Fort Anne, Douglas",
+        "employment_status": "Full-time permanent",
+        "start_date": "2019-01-15",
+        "iom_resident": true,
+        "iom_tax_resident": true,
+        "director": true,
+        "director_appointment_date": "2019-01-20",
+        "email": "catherine.brew@ipcc.im",
+        "phone": "+44 1624 123 006",
+        "qualifications": [
+          "LLB Law (LSE)",
+          "Barrister (Lincoln's Inn)",
+          "ICA Diploma in Corporate Governance"
+        ],
+        "responsibilities": [
+          "Overall business strategy and leadership",
+          "Board governance and chair",
+          "Client relationship management (key accounts)",
+          "Regulatory and government relations (IOM)",
+          "Risk management",
+          "M&A and corporate development"
+        ],
+        "dempe_evidence": {
+          "decision_authority": "Ultimate authority (Managing Director & Board Chair)",
+          "budget_authority": "Approves annual budgets and strategic investments",
+          "board_minutes": "Chair of all Board meetings (IOM location)",
+          "work_location": "IOM office (Fort Anne), 4 days/week; 1 day London",
+          "weekly_hours": 45
+        },
+        "salary": {
+          "annual_base": 180000,
+          "currency": "GBP",
+          "bonus_structure": "Up to 50% based on IPCC performance",
+          "equity": "20% equity ownership (founder)",
+          "pension_contribution": 0.15
+        }
+      }
+    ],
+    "board_composition": {
+      "total_directors": 3,
+      "executive_directors": 3,
+      "non_executive_directors": 0,
+      "iom_resident_directors": 3,
+      "board_meeting_frequency": "Quarterly (minimum)",
+      "board_meeting_location": "Fort Anne, Douglas, Isle of Man",
+      "quorum": 2,
+      "minutes_custodian": "Emma O'Brien (Compliance Officer)"
+    },
+    "premises": {
+      "primary_office": {
+        "address": "Fort Anne, Douglas, Isle of Man IM1 5PD",
+        "type": "Leased office space",
+        "square_footage": 3500,
+        "lease_term": "2022-01-01 to 2027-12-31 (6 years)",
+        "annual_rent": 42000,
+        "facilities": [
+          "Open-plan office (12 workstations)",
+          "Board room (12-person capacity)",
+          "2 meeting rooms (6-person each)",
+          "Secure document storage room",
+          "Kitchen and breakout area",
+          "IT server room (climate-controlled)"
+        ],
+        "utilities": {
+          "electricity": "Manx Utilities",
+          "internet": "Sure (dedicated fiber, 1Gbps)",
+          "phone": "Sure business line",
+          "security": "CCTV, alarm system, access control"
+        }
+      }
+    },
+    "dempe_substance_summary": {
+      "people": {
+        "total_iom_headcount": 12,
+        "iom_directors": 3,
+        "iom_ip_specialists": 4,
+        "iom_resident_employees": 12,
+        "decision_makers_iom_based": true,
+        "payroll": {
+          "total_annual": 950000,
+          "processed_by": "IPCC payroll (IOM)",
+          "iom_income_tax_withheld": true,
+          "iom_nic_contributions": true
+        }
+      },
+      "premises": {
+        "iom_office": true,
+        "office_address": "Fort Anne, Douglas, Isle of Man IM1 5PD",
+        "lease_in_ipcc_name": true,
+        "physical_presence": "12 employees, 5 days/week",
+        "board_meetings_held_iom": true
+      },
+      "process": {
+        "board_meetings_per_year": 4,
+        "board_resolutions": "All IP-related decisions minuted (IOM meetings)",
+        "budget_approval": "IPCC Board (IOM Directors)",
+        "external_counsel_instructions": "From IOM office (Dr. Chen, James MacDonald)",
+        "licensing_decisions": "IPCC Board (IOM)",
+        "ip_prosecution_oversight": "IOM-based (Dr. Chen, James MacDonald)"
+      },
+      "proof": {
+        "employment_contracts": "All employees under IOM employment law",
+        "payroll_records": "IOM payroll provider (quarterly submissions to IOM Treasury)",
+        "utility_bills": "IPCC name, IOM address",
+        "board_minutes": "Quarterly meetings, IOM location, signed originals",
+        "office_photos": "Available (Fort Anne office, staff at desks)",
+        "email_domain": "@ipcc.im (IOM entity)",
+        "bank_accounts": "IPCC IOM accounts (Barclays IOM, HSBC IOM)",
+        "esr_filings": "Annual ESR return to IOM Treasury (substance test compliance)"
+      }
+    },
+    "substance_risks": {
+      "risk_level": "LOW",
+      "mitigations": [
+        "All key decision-makers (Dr. Chen, David Kinrade, Catherine Brew) IOM resident",
+        "Board meetings held quarterly in IOM (Fort Anne office)",
+        "IP budget allocated and approved by IOM Board",
+        "External counsel instructions from IOM office",
+        "Annual ESR return demonstrates economic substance",
+        "12 employees in IOM (exceeds minimum substance requirements)",
+        "Leased premises in IPCC name (Fort Anne, 6-year lease)",
+        "Payroll processed in IOM, IOM tax and NIC contributions"
+      ],
+      "uk_cfc_considerations": [
+        "UK clients are licensees (not shareholders of IPCC)",
+        "IPCC profits arise from IP ownership (IOM-based management)",
+        "Transfer pricing documentation supports arm's length terms",
+        "IOM Economic Substance Act compliance (annual return)",
+        "UK tax authority inquiries: substance evidence readily available"
+      ]
+    }
+  },
+  "notes": [
+    "All personnel details are example/illustrative",
+    "Actual IOM substance should be documented with employment contracts, payroll records, photos, etc.",
+    "ESR evidence collection is ongoing (Phase 8 of IPCC framework)",
+    "Board minutes and resolutions should be retained as governance evidence",
+    "Annual ESR return to IOM Treasury due within 12 months of financial year-end"
+  ]
+}

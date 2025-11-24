@@ -1,3 +1,19 @@
+---
+doc: MSA_IP_Creation_ENHANCED
+document_type: agreement
+client: "{{client.name}}"
+phase: 4
+agent: contract-drafting
+version: 1.0
+date: 2025-11-24
+requires: ["Phase 3 outputs", "Structure Blueprint"]
+status: draft
+inbox_dir: "User Uploads"
+work_dir: "Documentation/IN PROCESS"
+out_dir: "Documentation/COMPLETED"
+word_count_target: 3500
+---
+
 # Master Services Agreement (IP Creation Services)
 
 > **Template Purpose**: This template provides comprehensive guidance for drafting a Master Services Agreement (MSA) between IPCC (service provider) and {{client.name}} (client) for IP creation services. This agreement governs the 3-meeting discovery and creation process, establishing IPCC's role as the IP creator and {{client.name}}'s role as the information provider and future licensee.

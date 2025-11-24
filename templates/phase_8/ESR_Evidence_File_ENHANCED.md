@@ -1,5 +1,6 @@
 ---
 doc: ESR_Evidence_File
+document_type: evidence
 client: "{{client.name}}"
 phase: 8
 agent: esr-evidence
@@ -144,6 +145,8 @@ For high-quality evidence, IPCC documents ALL five DEMPE functions (broader than
 
 **IOM Personnel Performing Development:**
 
+All development activities conducted by Isle of Man resident employees working from IPCC premises in Douglas:
+
 | Name | Employee ID | Role | IOM Resident | Qualifications | Hours (FY) |
 |------|-------------|------|--------------|----------------|------------|
 | [NAME] | EMP-001 | CTO | Yes (since [DATE]) | [Degree/Experience] | [XXX] |
@@ -153,6 +156,13 @@ For high-quality evidence, IPCC documents ALL five DEMPE functions (broader than
 [List all development personnel]
 
 **Total IOM Development Team:** [X] FTE employees
+
+**IOM Substance Note:** All development personnel are:
+- Employed by IPCC under Isle of Man employment contracts
+- Paid via IPCC Isle of Man payroll with IOM tax withholding
+- Physically present at IPCC Douglas office during working hours
+- Using IPCC-owned equipment located at Isle of Man premises
+- Supervised by IOM-based management
 
 **Development Activities in IOM (FY [YEAR]):**
 - Software development: [NUMBER] code commits by IOM developers
@@ -183,7 +193,19 @@ For high-quality evidence, IPCC documents ALL five DEMPE functions (broader than
 **Activity:** Ongoing improvement and refinement of existing IP
 
 **IOM Personnel Performing Enhancement:**
-[Same table structure as Development, different personnel or overlapping]
+
+All enhancement work performed by Isle of Man resident staff at IPCC Douglas office:
+
+| Name | Employee ID | Role | IOM Resident | Enhancement Activities | Hours (FY) |
+|------|-------------|------|--------------|----------------------|------------|
+| [NAME] | EMP-001 | CTO | Yes (since [DATE]) | Strategic enhancement planning | [XXX] |
+| [NAME] | EMP-002 | Lead Engineer | Yes (since [DATE]) | Technical improvements | [XXX] |
+| [NAME] | EMP-005 | Senior Designer | Yes (since [DATE]) | Design refinements | [XXX] |
+[List enhancement personnel]
+
+**Total IOM Enhancement Team:** [X] FTE employees
+
+**IOM Substance Note:** Enhancement decisions made by IOM board and executed by IOM personnel.
 
 **Enhancement Activities in IOM (FY [YEAR]):**
 - Software version upgrades: [NUMBER] releases, all developed in IOM
@@ -259,12 +281,20 @@ For high-quality evidence, IPCC documents ALL five DEMPE functions (broader than
 
 **IOM Personnel Performing Exploitation:**
 
+All commercial exploitation conducted by Isle of Man personnel from IPCC Douglas office:
+
 | Name | Employee ID | Role | Exploitation Activities |
 |------|-------------|------|----------------------|
 | [NAME] | EMP-[X] | Commercial Director | Licensing strategy, deal negotiation |
 | [NAME] | EMP-[X] | Licensing Manager | License compliance, revenue collection |
 | [NAME] | EMP-[X] | Finance Manager | Royalty invoicing, revenue accounting |
 [List exploitation personnel]
+
+**IOM Substance Note:** All licensing decisions, contract negotiations, and royalty management conducted in Isle of Man:
+- License agreements negotiated and signed by IOM-based Commercial Director
+- Royalty invoices generated from IOM finance systems
+- Revenue received into IPCC Isle of Man bank accounts
+- License compliance monitored by IOM personnel
 
 **Exploitation Activities in IOM (FY [YEAR]):**
 - License agreements executed: [NUMBER] (all negotiated by IOM team)
@@ -831,6 +861,27 @@ IPCC's IOM expenditure of £[AMOUNT] is proportionate to royalty revenue of £[A
 **Next Return Due:** [DATE] (for FY [YEAR+1])
 
 **Word Count:** [Minimum 300 words for ESR Annual Return section]
+
+---
+
+## Commercial Purpose
+
+This Economic Substance Requirements Evidence File serves the essential commercial purpose of documenting IPCC's legitimate business operations and regulatory compliance in the Isle of Man. The commercial justification includes:
+
+**Business Benefits:**
+- Demonstrates full regulatory compliance with IOM Economic Substance Requirements to maintain good standing
+- Provides auditable evidence for tax authorities (IOM and UK) to support transfer pricing positions
+- Documents genuine economic activity and substance to protect against BEPS challenges
+- Supports IPCC's reputation as a credible, compliant IP holding company
+
+**Risk Mitigation:**
+- Protects against penalties and sanctions for ESR non-compliance
+- Defends against potential CFC challenges by UK HMRC
+- Provides evidence trail for OECD BEPS compliance
+- Reduces audit risk and regulatory scrutiny
+
+**Commercial Proportionality:**
+The comprehensive evidence collection (personnel records, financial documentation, meeting minutes, facility evidence) is proportionate to IPCC's IP holding business with annual revenue of £[AMOUNT] and is standard practice for regulated IP companies operating in international tax-compliant structures.
 
 ---
 

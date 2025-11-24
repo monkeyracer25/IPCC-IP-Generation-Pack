@@ -1,5 +1,6 @@
 ---
 doc: Outbound_Licence_Agreement
+document_type: agreement
 client: "{{client.name}}"
 phase: 3
 agent: licence-drafting

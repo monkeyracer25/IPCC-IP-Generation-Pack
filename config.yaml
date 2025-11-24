@@ -1,9 +1,9 @@
 # IPCC BMAD Expansion Pack - BMAD v6 Configuration
-# Version: 2.0.0 (v6-compatible)
-# Last Updated: 2025-10-13
+# Version: 6.1.0 (Production Ready)
+# Last Updated: 2025-11-24
 
 name: ipcc-bmad-pack
-version: 2.0.0
+version: 6.1.0
 short-title: IPCC DEMPE Compliance Pack
 description: >-
   IP holding company documentation toolkit ensuring all DEMPE (Development,

@@ -90,16 +90,22 @@ which ipcc-install  # Should show a path
 ### New Client Workflow (Step-by-Step)
 
 #### Step 1: Initialize Client Workspace
-```bash
-# Run the installer
-ipcc-install
 
-# You'll be prompted for:
-# - Client slug (e.g., "acme-co")
-# - Client full name (e.g., "Acme Corporation Ltd")
-# - Workspace directory (e.g., "/Users/you/IPCC-Clients/acme-co")
-# - Supabase project URL (optional)
-# - Supabase API key (optional)
+**In Claude Code, use the slash command:**
+```bash
+/ipcc-init
+```
+
+**You'll be prompted for:**
+- Client slug (e.g., "acme-co")
+- Client full name (e.g., "Acme Corporation Ltd")
+- Workspace directory (e.g., "/Users/you/IPCC-Clients/acme-co")
+- Supabase project URL (optional)
+- Supabase API key (optional)
+
+**Alternative (if slash commands unavailable):**
+```bash
+node bin/install.js
 ```
 
 **This creates:**

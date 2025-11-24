@@ -1,5 +1,6 @@
 ---
 doc: IP_Opportunity_Map
+document_type: map
 client: "{{client.name}}"
 phase: 1
 agent: ip-opportunity-clearance

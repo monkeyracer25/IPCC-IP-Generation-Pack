@@ -1,5 +1,6 @@
 ---
-doc: Creation_Dossier
+doc: Creation_Dossier_ENHANCED
+document_type: dossier
 client: "{{client.name}}"
 phase: 4
 agent: creation-dossier

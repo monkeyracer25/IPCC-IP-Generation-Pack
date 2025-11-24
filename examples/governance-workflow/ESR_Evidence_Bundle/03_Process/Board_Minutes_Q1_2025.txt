@@ -1,0 +1,387 @@
+FINSERVE IOM LTD - BOARD MEETING MINUTES
+Meeting: Q1 2025 Board Meeting
+Date: 28 March 2025, 10:00 AM - 12:30 PM
+Location: Fort Anne, Douglas, Isle of Man IM1 5PD (Board Room)
+
+═══════════════════════════════════════════════════════════════════════
+
+PRESENT:
+
+Directors:
+- Catherine Quayle (Managing Director, Chair)
+
+In Attendance:
+- Liam Corlett (IP Manager, Secretary)
+- Sophie Kelly (Finance & Compliance Officer)
+
+Apologies:
+- None
+
+═══════════════════════════════════════════════════════════════════════
+
+1. WELCOME & OPENING
+
+Catherine Quayle (Chair) opened the meeting at 10:00 AM and welcomed attendees.
+
+Quorum confirmed: 1 Director present (quorum met per Articles of Association).
+
+Meeting held at Fort Anne office, Douglas, Isle of Man IM1 5PD (IOM location confirmed for substance purposes).
+
+═══════════════════════════════════════════════════════════════════════
+
+2. DECLARATIONS OF INTEREST
+
+No conflicts of interest declared by Directors or attendees.
+
+═══════════════════════════════════════════════════════════════════════
+
+3. APPROVAL OF PREVIOUS MINUTES
+
+Minutes of Q4 2024 Board Meeting (held 15 December 2024, Fort Anne) were reviewed.
+
+RESOLVED: Minutes of Q4 2024 meeting approved as accurate record.
+Signed by: Catherine Quayle (Chair)
+
+═══════════════════════════════════════════════════════════════════════
+
+4. FINANCIAL REVIEW (Q1 2025)
+
+Sophie Kelly (Finance Officer) presented Q1 2025 financial results.
+
+Revenue (Q1 2025):
+- IP licensing royalties: £2,000,000
+- Breakdown by licensee:
+  * PayTech UK Ltd: £850,000 (5% of £17M net revenues)
+  * FinFlow Europe GmbH: £650,000 (5% of £13M net revenues)
+  * CardSys PLC: £500,000 (5% of £10M net revenues)
+- Total Q1 revenue: £2,000,000 (vs. Q1 2024: £1,750,000, +14% YoY)
+
+Operating Expenditure (Q1 2025):
+- Payroll (3 employees): £53,210
+- Office rent (Fort Anne, quarterly): £3,000
+- Utilities (electricity, internet, phone): £800
+- Professional fees (legal, accounting): £4,500
+- Patent/trademark renewals: £490
+- Total Q1 expenditure: £62,000
+
+Net Profit (Q1 2025): £1,938,000 (before tax)
+IOM Corporate Tax: £0 (0% rate for IP income under IOM IP regime)
+
+Cash Position (31 March 2025):
+- IOM bank accounts (Barclays IOM): £5,200,000
+- Receivables (March invoices): £750,000
+- Total liquidity: £5,950,000
+
+RESOLVED: Q1 2025 financial results approved by Board.
+Noted: Strong revenue growth (+14% YoY), healthy cash position.
+
+Action: Sophie Kelly to file Q1 2025 VAT return (IOM) by 30 April 2025.
+
+═══════════════════════════════════════════════════════════════════════
+
+5. IP PORTFOLIO UPDATE
+
+Liam Corlett (IP Manager) provided IP portfolio update.
+
+Patents (Payment Processing Technology):
+- US Patent 10,123,456: Active, maintenance fee paid February 2025 (next due 2029)
+- EP Patent 3,789,012: Active, annuities paid for UK, DE, FR, NL (2025 validated states)
+- GB Patent 2567890.1: Active, renewal fee paid January 2025 (next due 2026)
+- Status: All 3 patents in good standing, no expiries until 2032-2035.
+
+Trademarks:
+- FINSERVE (UK, EU): Registered, renewals due 2028.
+- PAYFLOW (UK): Registered, renewal due 2026.
+
+Trade Secrets:
+- Payment processing algorithms (proprietary, confidential)
+- Software source code (GitHub private repositories, access controls)
+- Client integration protocols (NDA-protected)
+
+Freedom to Operate:
+- No infringement risks identified (quarterly monitoring via CPA Global)
+- Competitor patent watch: 2 new applications detected (non-conflicting)
+
+RESOLVED: IP portfolio update noted. No action required.
+
+Action: Liam Corlett to continue quarterly FTO monitoring.
+
+═══════════════════════════════════════════════════════════════════════
+
+6. LICENSING STRATEGY & NEW LICENSEE APPROVALS
+
+Catherine Quayle (Chair) presented licensing strategy update.
+
+Existing Licensees (3 active):
+- PayTech UK Ltd: Exclusive UK territory, 5% royalty, license expires 2028.
+- FinFlow Europe GmbH: Exclusive DE/FR/NL, 5% royalty, license expires 2029.
+- CardSys PLC: Non-exclusive UK, 5% royalty, license expires 2027.
+
+New Licensee Applications (2 proposals reviewed):
+
+**Proposal 1: SwiftPay Nordic AB (Sweden)**
+- Territory: Sweden, Norway, Denmark, Finland (Nordic exclusive)
+- Royalty: 5% of net revenues (consistent with existing licenses)
+- Term: 5 years (2025-2030)
+- Upfront fee: £50,000
+- Due diligence: Completed by Liam Corlett (credit check: PASS, no red flags)
+- Legal review: Draft license reviewed by external counsel (Cains Advocates, IOM)
+
+RESOLVED: Board approves license to SwiftPay Nordic AB.
+Terms: Nordic exclusive, 5% royalty, 5-year term, £50k upfront fee.
+Authority: Catherine Quayle authorized to execute license agreement.
+
+Action: Liam Corlett to finalize license agreement with SwiftPay Nordic AB by 15 April 2025.
+
+**Proposal 2: PayIndia Tech Pvt Ltd (India)**
+- Territory: India (exclusive)
+- Royalty: 4% of net revenues (reduced rate for emerging market, benchmarked)
+- Term: 7 years (2025-2032)
+- Upfront fee: £25,000
+- Due diligence: Completed by Liam Corlett (credit check: PASS, compliance verified)
+- Legal review: Draft license reviewed by external counsel (Cains Advocates, IOM)
+- Currency risk: Royalties payable in GBP (mitigates INR volatility)
+
+RESOLVED: Board approves license to PayIndia Tech Pvt Ltd.
+Terms: India exclusive, 4% royalty, 7-year term, £25k upfront fee.
+Authority: Catherine Quayle authorized to execute license agreement.
+
+Action: Liam Corlett to finalize license agreement with PayIndia Tech Pvt Ltd by 30 April 2025.
+
+Revenue Impact (New Licenses):
+- SwiftPay Nordic AB: Estimated £200k annual royalties (5% of £4M projected revenues)
+- PayIndia Tech Pvt Ltd: Estimated £80k annual royalties (4% of £2M projected revenues)
+- Total incremental revenue: £280k annual (starting Q2 2025)
+
+DEMPE Evidence:
+- Both licensing decisions made by IOM Board (Catherine Quayle, IOM Director)
+- Board meeting held in IOM (Fort Anne office, Douglas)
+- Due diligence and legal review coordinated from IOM office (Liam Corlett, IOM)
+- Execution authority with IOM Director (Catherine)
+
+═══════════════════════════════════════════════════════════════════════
+
+7. BUDGET ALLOCATION (Q2 2025)
+
+Sophie Kelly (Finance Officer) presented Q2 2025 budget proposal.
+
+Payroll (Q2 2025):
+- 3 employees (Catherine, Liam, Sophie): £53,210 (unchanged from Q1)
+- Annual review due Q4 2025 (no salary changes Q2)
+
+Operating Expenditure (Q2 2025):
+- Office rent (Fort Anne): £3,000
+- Utilities: £800
+- Professional fees (legal, accounting, tax advisory): £6,000 (increased for new license reviews)
+- Patent/trademark renewals: £1,200 (annual renewals due Q2)
+- Software/IT: £500 (GitHub, CPA Global subscriptions)
+- Travel (client meetings, conferences): £1,500
+- Total Q2 budget: £66,210
+
+RESOLVED: Q2 2025 budget approved by Board.
+Authority: Catherine Quayle authorized to approve expenditures up to £10k per item (within approved budget categories).
+
+Action: Sophie Kelly to track Q2 expenditure vs. budget, report at Q2 Board meeting (June 2025).
+
+═══════════════════════════════════════════════════════════════════════
+
+8. ESR EVIDENCE COLLECTION (Q1 2025)
+
+Sophie Kelly (Finance Officer) presented Q1 2025 ESR evidence summary.
+
+IOM Economic Substance Return (ESR) Compliance:
+
+**Personnel Evidence (Q1 2025)**:
+- 3 IOM employees (Catherine, Liam, Sophie) - all IOM tax residents
+- Payroll Q1: £48,250 gross wages + £4,610 employer pension = £52,860
+- Employment contracts on file (IOM employment law)
+- Office presence: 60 days per employee (5 days/week, Jan-Mar)
+- Employee photos: Available (staff at Fort Anne desks, actual not stock)
+
+**Premises Evidence (Q1 2025)**:
+- Fort Anne office: Leased in FinServe IOM Ltd name (2022-2027, £12k annual rent)
+- Utility bills: Electricity (£300 Q1), internet (£350 Q1), phone (£150 Q1) - all FinServe name, IOM address
+- Board meeting location: Fort Anne office (today's meeting, 28 March 2025)
+- Photos: Available (Board room, office space, physical presence)
+
+**Process Evidence (Q1 2025)**:
+- Board meetings: 1 meeting held Q1 (today, 28 March 2025, Fort Anne, IOM)
+- Licensing decisions: 2 new licenses approved (SwiftPay Nordic, PayIndia) - IOM Board approval
+- Budget allocation: Q2 2025 budget approved (IOM Director authority)
+- External counsel instructions: Cains Advocates (IOM) retained for license reviews (instruction from Catherine, IOM office)
+
+**Proof Evidence (Q1 2025)**:
+- Control register: 5 entries Q1 (Phase 8 evidence collection activities logged)
+- Audit trail: 15 audit log entries Q1 (governance events, document updates, decisions)
+- SHA256 hashes: All Q1 documents hashed for immutability (control register)
+- Bank statements: Barclays IOM accounts (payroll, rent, professional fees paid from IOM accounts)
+
+ESR Return Status:
+- Annual ESR return due: 31 March 2026 (12 months post-FYE 31 March 2025)
+- Q1 2025 evidence: Collected and documented (today's evidence bundle)
+- Quarterly evidence plan: Q2, Q3, Q4 2025 to be collected (ongoing Phase 8 process)
+
+RESOLVED: Q1 2025 ESR evidence collection noted and approved.
+Noted: IOM substance requirements met (adequate employees, premises, expenditure, CIGA).
+
+Action: Sophie Kelly to prepare Q2 2025 ESR evidence bundle (due June 2025, Q2 Board meeting).
+
+═══════════════════════════════════════════════════════════════════════
+
+9. TAX & COMPLIANCE UPDATE
+
+Sophie Kelly (Finance Officer) provided tax and compliance update.
+
+IOM Corporate Tax:
+- Tax rate: 0% (IP income under IOM IP regime)
+- No corporation tax due for FY 2025
+- ESR filing: Annual return due 31 March 2026 (substance evidence collected quarterly)
+
+IOM VAT:
+- VAT registration: Not required (licensing services to non-IOM entities, zero-rated)
+- Q1 2025 VAT return: Filed 15 April 2025 (£0 VAT due)
+
+UK Tax (Licensee Perspective):
+- UK licensees (PayTech UK, CardSys PLC) pay 5% royalties to FinServe IOM
+- Withholding tax (UK→IOM): 0% (UK-IOM double tax treaty, Article 12)
+- CFC risk: UK licensees could face CFC charges if FinServe lacks substance
+- Mitigation: IOM substance evidenced (3 employees, Fort Anne office, IOM Board meetings, IOM decision authority)
+
+Transfer Pricing:
+- Royalty rate: 5% of licensee net revenues (benchmarked to fintech IP licenses)
+- Benchmarking study: Completed 2023 (RoyaltyRange, 3-8% corridor for software IP, FinServe at 5% = arm's length)
+- No TP adjustments required Q1 2025
+
+RESOLVED: Tax and compliance update noted. No action required.
+
+Action: Sophie Kelly to monitor UK licensee CFC positions, update ESR evidence quarterly.
+
+═══════════════════════════════════════════════════════════════════════
+
+10. RISK REVIEW
+
+Catherine Quayle (Chair) led risk review discussion.
+
+Key Risks (Q1 2025):
+
+**1. IOM Substance Insufficiency (LOW)**
+- Current status: 3 IOM employees, Fort Anne office, IOM Board meetings (quarterly), £250k annual expenditure
+- Mitigation: Quarterly ESR evidence collection (Phase 8 ongoing), annual ESR return filed on time
+- Action: Continue quarterly evidence collection (no changes needed)
+
+**2. UK Licensee CFC Challenge (MEDIUM)**
+- Risk: UK licensees (PayTech UK, CardSys PLC) could face HMRC CFC charges if FinServe deemed insufficiently substantial
+- Mitigation: IOM substance evidenced, 5% royalty arm's length (benchmarked), licensing decisions made by IOM Board
+- Action: Monitor UK tax landscape, provide substance evidence to licensees if requested (for their CFC defenses)
+
+**3. Patent Expiry (LOW, Long-term)**
+- US Patent expires 2032 (7 years remaining), EP Patent expires 2033, GB Patent expires 2035
+- Revenue impact: Post-expiry, generic competitors could enter market (royalty revenues decline)
+- Mitigation: Product roadmap (FinServe v2.0 development), next-generation patents in pipeline
+- Action: Liam Corlett to coordinate with R&D partners on v2.0 patent filings (target Q4 2025)
+
+**4. Client Concentration (MEDIUM)**
+- Risk: PayTech UK represents 43% of Q1 revenues (£850k of £2M total)
+- Impact: Loss of PayTech UK license would materially impact revenues
+- Mitigation: New licensees (SwiftPay Nordic, PayIndia) to diversify revenue base (target 5+ licensees by 2026)
+- Action: Catherine Quayle to pursue additional licensee opportunities (target: 2 new licenses Q2-Q3 2025)
+
+RESOLVED: Risk review noted. Actions assigned as above.
+
+═══════════════════════════════════════════════════════════════════════
+
+11. ANY OTHER BUSINESS (AOB)
+
+**Software Update (Liam Corlett)**:
+- PayFlow v3.2 software release planned Q2 2025 (performance improvements, new API endpoints)
+- Licensee testing: PayTech UK beta testing (positive feedback)
+- Release date: 15 May 2025 (all licensees to be notified)
+
+**Conference Attendance (Catherine Quayle)**:
+- FinTech Europe Conference (Berlin, 20-22 May 2025)
+- Catherine to attend (networking, new licensee prospects)
+- Travel budget: £2,000 (within Q2 approved budget)
+
+**Office Lease Renewal (Sophie Kelly)**:
+- Fort Anne lease expires December 2027 (2.5 years remaining)
+- Landlord (Fort Anne Management) indicated willingness to renew early
+- Proposal: Negotiate 5-year extension (2027-2032) at current rate (£12k annual)
+- Decision: Defer to Q3 2025 Board meeting (no urgency)
+
+No other business raised.
+
+═══════════════════════════════════════════════════════════════════════
+
+12. NEXT MEETING
+
+Next Board meeting scheduled: Q2 2025 Board Meeting
+Date: 27 June 2025, 10:00 AM
+Location: Fort Anne, Douglas, Isle of Man IM1 5PD (Board Room)
+
+Agenda items (preliminary):
+- Q2 2025 financial results
+- New licensee performance (SwiftPay Nordic, PayIndia)
+- Q2 ESR evidence review
+- Patent v2.0 filing strategy
+
+═══════════════════════════════════════════════════════════════════════
+
+13. MEETING CLOSE
+
+Catherine Quayle (Chair) thanked attendees and closed the meeting at 12:30 PM.
+
+Meeting duration: 2.5 hours
+Location confirmed: Fort Anne, Douglas, Isle of Man IM1 5PD (IOM substance evidence)
+
+═══════════════════════════════════════════════════════════════════════
+
+MINUTES APPROVED:
+
+Prepared by: Liam Corlett (Secretary)
+Date: 28 March 2025
+
+Reviewed and approved by:
+
+Catherine Quayle
+Managing Director & Chair
+FinServe IOM Ltd
+
+Signature: _Catherine Quayle_ (signed original on file)
+Date: 28 March 2025
+
+═══════════════════════════════════════════════════════════════════════
+
+DISTRIBUTION:
+
+- Catherine Quayle (Managing Director)
+- Liam Corlett (IP Manager, Secretary)
+- Sophie Kelly (Finance & Compliance Officer)
+- File: Board Minutes folder (Fort Anne office, secure storage)
+- Control Register: Entry added (Phase 8 governance evidence)
+
+═══════════════════════════════════════════════════════════════════════
+
+GOVERNANCE EVIDENCE NOTES:
+
+**DEMPE Evidence (IOM)**:
+- Development: N/A (IP already developed, licensed to third parties)
+- Enhancement: Product roadmap approved (PayFlow v3.2, v2.0 patents) - IOM Board decision
+- Maintenance: Patent/trademark renewals coordinated from IOM (Liam, under Catherine oversight)
+- Protection: No enforcement actions Q1 (FTO monitoring ongoing, IOM-based)
+- Exploitation: 2 new licenses approved (SwiftPay Nordic, PayIndia) - IOM Board decision, Catherine authorized to execute
+
+**IOM Substance Evidence**:
+- People: 3 IOM employees present (Catherine, Liam, Sophie) - all confirmed IOM office attendance Q1
+- Premises: Meeting held Fort Anne office, Douglas, IOM (physical Board meeting, not virtual)
+- Process: Licensing decisions made by IOM Board (Catherine, IOM Director), budget approved by IOM Board, external counsel (Cains Advocates, IOM) instructed from IOM
+- Proof: Board minutes (signed original), control register entry, audit log entries, photos of Board meeting (available)
+
+**UK CFC Defense**:
+- FinServe IOM has UK licensees (PayTech UK, CardSys PLC)
+- IOM substance evidenced: 3 employees, Fort Anne office, IOM Board meetings, IOM licensing decisions
+- Arm's length pricing: 5% royalty (benchmarked, 3-8% corridor)
+- UK licensees can use FinServe substance evidence for CFC defenses (if HMRC challenges)
+
+═══════════════════════════════════════════════════════════════════════
+
+END OF MINUTES

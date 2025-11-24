@@ -1,6 +1,6 @@
 {
   "name": "@monkeyracer25/ipcc-bmad-v6",
-  "version": "2.0.0",
+  "version": "6.1.0",
   "description": "IPCC BMAD Pack v6 - Production-ready BMAD v6 compatible IP documentation system for DEMPE-compliant Isle of Man structures",
   "type": "module",
   "main": "bin/install.js",
@@ -57,7 +57,7 @@
   },
   "bmad": {
     "version": "6.0.0-alpha.0",
-    "packVersion": "2.0.0",
+    "packVersion": "6.1.0",
     "packType": "expansion",
     "configFile": "config.yaml",
     "agents": 33,
